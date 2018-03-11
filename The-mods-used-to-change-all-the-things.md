@@ -6,6 +6,10 @@ Ruins
 
 Custom Gen
 
+Utility Worlds
+
+Advanced Rocketry
+
 # Data Export
 Mputils
 
@@ -14,44 +18,93 @@ NEI addon
 # Custom GUI And Menu
 
 Launch GUI
+
 Itlt
+
 MpBasic
+
 Custom Main Menu
+
 Crash Log Additions
 
-Starting Inventory 物品配置
-Lore Expansion 教程编辑
-Enchiridion 教程编辑
-Better Questing 教程编辑
+Custom Cursor
 
-Custom Cursor 自定义鼠标
-MT Utils 方块与物品数据调整+格雷修改
-Craft Tweaker 合成及其它编辑
-External Tweaker 合成编辑
-Bigger Crafting Table 合成编辑
-GTTweaker 格雷修改
-TFC Tweaker 群峦修改
-Utility Worlds 世界添加
-Advanced Rocketry 世界添加
-Too Much Loot 地牢箱修改
-Simple Achievements 成就编辑
-Mob Properties 生物数据编辑
-Special AI 生物数据编辑
-Ender Zoo 生物数据编辑
-Friendly Mob 生物数据编辑
-Spice of Life 饥饿调整
-Hanger Overhaul 饥饿调整
-Music Choices 自定义音乐
-INpureCore NEI剔除
-Online Pic Frame 地图编辑
-Restricted Portals 地图编辑
-You Shall Not Stack 游戏内容修改
-Shadow Tweaks 游戏内容修改
-Twisted Tweaks 游戏内容修改
-Increase Mobs 游戏内容修改（生物）
-Accidentally circumstantial events 事件触发
-Default Key 键位保持
-Misc Tweaks 游戏内容修改
-HardCore Map Reset 地图保存
-FTB系列
-自定义物品（多个 暂命名）
+# Quests Thing
+
+Starting Inventory
+
+Lore Expansion
+
+Enchiridion
+
+Better Questing
+
+# Recipes Tweaks
+
+MT Utils
+
+Craft Tweaker
+
+External Tweaker
+
+Bigger Crafting Table
+
+GTTweaker
+
+TFC Tweaker
+
+Too Much Loot
+
+Simple Achievements
+
+# Mobs tweak
+
+Mob Properties
+
+Special AI
+
+Ender Zoo
+
+Friendly Mob
+
+# Game Content Change
+
+Spice of Life
+
+Hanger Overhaul
+
+You Shall Not Stack
+
+Shadow Tweaks
+
+Twisted Tweaks
+
+Increase Mobs
+
+Misc Tweaks
+
+Restricted Portals
+
+# Custom Music
+
+Music Choices
+
+Ambience
+
+# Misc
+
+INpureCore
+
+Online Pic Frame
+
+Accidentally circumstantial events
+
+Default Key
+
+Default Option
+
+HardCore Map Reset
+
+FTB
+
+CS3
