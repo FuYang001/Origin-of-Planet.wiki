@@ -29,7 +29,7 @@ Crash Log Additions
 
 Custom Cursor
 
-# Quests Thing
+# Quest Things
 
 Starting Inventory
 
