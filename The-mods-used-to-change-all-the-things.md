@@ -1,4 +1,4 @@
-COG (custom ore generation)  世界生成
+# COG (custom ore generation)  世界生成
 Ruins 世界生成
 Custom Gen 世界生成 （更加简易 但延伸性不足）
 Mputils 数据导出
