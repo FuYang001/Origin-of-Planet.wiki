@@ -11,15 +11,19 @@ Mputils
 
 NEI addon
 
-Launch GUI 游戏提示
-Itlt 游戏界面修改
+# Custom GUI And Menu
+
+Launch GUI
+Itlt
+MpBasic
+Custom Main Menu
+Crash Log Additions
+
 Starting Inventory 物品配置
 Lore Expansion 教程编辑
 Enchiridion 教程编辑
 Better Questing 教程编辑
-MpBasic 界面设计
-Custom Main Menu 界面设计
-Crash Log Additions 崩溃报告内容增加
+
 Custom Cursor 自定义鼠标
 MT Utils 方块与物品数据调整+格雷修改
 Craft Tweaker 合成及其它编辑
