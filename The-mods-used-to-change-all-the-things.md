@@ -1,7 +1,7 @@
-#世界生成
+世界生成
 Custom Ore Generation
-Ruins 世界生成
-Custom Gen 世界生成 （更加简易 但延伸性不足）
+Ruins
+Custom Gen
 ## 2
 Mputils 数据导出
 Launch GUI 游戏提示
