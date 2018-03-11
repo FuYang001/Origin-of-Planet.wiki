@@ -85,11 +85,11 @@ Misc Tweaks
 
 Restricted Portals
 
+Hardcore Darkness
+
 # Custom Music
 
 Music Choices
-
-Ambience
 
 # Misc
 
