@@ -1,4 +1,4 @@
-世界生成
+# World Generation
 
 Custom Ore Generation
 
@@ -6,8 +6,11 @@ Ruins
 
 Custom Gen
 
+# Date Export
+Mputils
 
-Mputils 数据导出
+NEI addon
+
 Launch GUI 游戏提示
 Itlt 游戏界面修改
 Starting Inventory 物品配置
