@@ -39,7 +39,7 @@ Enchiridion
 
 Better Questing
 
-# Recipes Tweaks
+# Recipe Tweaks
 
 MT Utils
 
@@ -57,7 +57,7 @@ Too Much Loot
 
 Simple Achievements
 
-# Mobs tweak
+# Mob tweaks
 
 Mob Properties
 
