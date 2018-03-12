@@ -47,6 +47,8 @@ MT Utils
 
 Craft Tweaker
 
+Mod Tweaker
+
 External Tweaker
 
 Bigger Crafting Table
