@@ -6,6 +6,8 @@ Ruins
 
 Custom Gen
 
+Biome Tweak
+
 Utility Worlds
 
 Advanced Rocketry
@@ -53,10 +55,6 @@ GTTweaker
 
 TFC Tweaker
 
-Too Much Loot
-
-Simple Achievements
-
 # Mob tweaks
 
 Mob Properties
@@ -93,6 +91,8 @@ Music Choices
 
 # Misc
 
+Block Properties
+
 INpureCore
 
 Online Pic Frame
@@ -108,3 +108,7 @@ HardCore Map Reset
 FTB
 
 CS3
+
+Too Much Loot
+
+Simple Achievements
