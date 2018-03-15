@@ -119,6 +119,8 @@ FTB
 
 CS3
 
+Content Tweaker
+
 Too Much Loot
 
 Simple Achievements
