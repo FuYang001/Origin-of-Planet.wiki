@@ -31,6 +31,8 @@ Crash Log Additions
 
 Custom Cursor
 
+Custom CutScene
+
 # Quest Things
 
 Starting Inventory
@@ -52,6 +54,8 @@ Mod Tweaker
 External Tweaker
 
 Bigger Crafting Table
+
+Larger Workbenches
 
 GTTweaker
 
@@ -87,6 +91,8 @@ Restricted Portals
 
 Hardcore Darkness
 
+Hardmod Tweaks
+
 # Custom Music
 
 Music Choices
@@ -94,6 +100,8 @@ Music Choices
 # Misc
 
 Block Properties
+
+Default World Generator
 
 INpureCore
 
