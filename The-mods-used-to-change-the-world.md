@@ -111,8 +111,6 @@ Online Pic Frame
 
 Accidentally circumstantial events
 
-Default Key
-
 Default Option
 
 HardCore Map Reset
