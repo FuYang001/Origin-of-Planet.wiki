@@ -17,6 +17,8 @@ Mputils
 
 NEI addon
 
+NEI integration
+
 # Custom GUI And Menu
 
 Launch GUI
